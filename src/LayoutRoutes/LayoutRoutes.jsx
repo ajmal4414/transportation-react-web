@@ -15,7 +15,7 @@ function LayoutRoutes(){
             <Header/>
             <Routes>
             <Route path="/" element={<Home/>}/>
-            <Route path="/transportation-react-webgit" element={<Home/>}/>
+            <Route path="/transportation-react-web" element={<Home/>}/>
             <Route path="/services" element={<Services/>}/>
             <Route path="/about" element={<About/>}/>
             <Route path="/work" element={<Work/>}/>
