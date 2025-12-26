@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/transportation-react-web/static/css/main.dede119d.css",
-    "main.js": "/transportation-react-web/static/js/main.721a9ba9.js",
+    "main.js": "/transportation-react-web/static/js/main.ab8ec624.js",
     "static/js/453.65fb7469.chunk.js": "/transportation-react-web/static/js/453.65fb7469.chunk.js",
     "static/media/welcome3.jpg": "/transportation-react-web/static/media/welcome3.bc64bf20be9aabe32253.jpg",
     "static/media/welcome1.jpg": "/transportation-react-web/static/media/welcome1.da7e05c349e8a7ecb34e.jpg",
@@ -18,11 +18,11 @@
     "static/media/slick.woff": "/transportation-react-web/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/transportation-react-web/index.html",
     "main.dede119d.css.map": "/transportation-react-web/static/css/main.dede119d.css.map",
-    "main.721a9ba9.js.map": "/transportation-react-web/static/js/main.721a9ba9.js.map",
+    "main.ab8ec624.js.map": "/transportation-react-web/static/js/main.ab8ec624.js.map",
     "453.65fb7469.chunk.js.map": "/transportation-react-web/static/js/453.65fb7469.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dede119d.css",
-    "static/js/main.721a9ba9.js"
+    "static/js/main.ab8ec624.js"
   ]
 }
